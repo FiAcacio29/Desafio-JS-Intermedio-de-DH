@@ -1,0 +1,59 @@
+// ejercicio 1- Unir dos arrays
+function unirArrays(arr1, arr2) {
+    return arr1.concat(arr2);
+}
+
+let arregloPrueba = [4, 5, 6]
+console.log(unirArrays([1, 2, 3],arregloPrueba )); // Output: [1, 2, 3, 4, 5, 6]
+
+// ejercicio 2- 
+function eliminarPrimerElemento(array) {
+    array.shift();
+    return array;
+}
+
+let colores = ["negro", "azul", "violeta", "rojo"]
+console.log(eliminarPrimerElemento(colores))
+
+// ejercicio 3
+function convertirTexto(string){
+    console.log(string.toLowerCase());
+    console.log(string.toUpperCase());
+}
+
+let palabras = "Hola como estas, me llamo fiama"
+convertirTexto(palabras)
+
+// ejercicio 4
+
+let persona = {
+    nombre : "Sandra",
+    edad: 25,
+    ocupacion: "Ingeniera"
+}
+
+function mostrar(quien){
+    console.log(quien.nombre)
+    console.log(quien.edad)
+    console.log(quien.ocupacion)
+}
+
+mostrar(persona)
+
+// ejercicio 5
+
+persona.ubicacion = {
+    codigoPostal: 5000,
+    ciudad: "Cordoba",
+    calle: "Rafael Nuñez",
+    numero:"2230"
+};
+console.log(persona)
+
+function eliminar(objeto){
+    delete objeto.edad
+    delete objeto.ubicacion.codigoPostal
+}
+
+eliminar(persona)
+console.log(persona)
