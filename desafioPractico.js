@@ -53,10 +53,31 @@ persona.ubicacion = {
 };
 console.log(persona)
 
-function eliminar(objeto){
-    delete objeto.edad
-    delete objeto.ubicacion.codigoPostal
+function eliminar(objeto, prop){
+   switch(prop){
+    case "nombre":
+        delete objeto.nombre
+    break;
+    case "edad":
+        delete objeto.edad
+    break;
+    case "ocupacion":
+        delete objeto.ocupacion
+    break;
+    case "habilidades":
+        delete objeto.habilidades
+    break;
+    case "estudio":
+        delete objeto.estudio
+    break;
+    case "ubicacion":
+        delete objeto.ubicacion
+    break;
+    default:
+        console.log("Dicha propiedad no existe en el objeto");
+    break;
+   }
 }
 
-eliminar(persona)
+eliminar(persona, "nombre");
 console.log(persona)
