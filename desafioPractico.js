@@ -6,7 +6,7 @@ function unirArrays(arr1, arr2) {
 let arregloPrueba = [4, 5, 6]
 console.log(unirArrays([1, 2, 3],arregloPrueba )); // Output: [1, 2, 3, 4, 5, 6]
 
-// ejercicio 2- 
+// ejercicio 2- Eliminar primer elemento en un array mediante funcion 
 function eliminarPrimerElemento(array) {
     array.shift();
     return array;
@@ -37,6 +37,9 @@ function mostrar(quien){
     console.log(quien.edad)
     console.log(quien.ocupacion)
 }
+
+persona.estudio= "Universitario"
+persona.habilidades = "js,ccs,html"
 
 mostrar(persona)
 
